@@ -1,0 +1,4 @@
+interface:
+  display_name: "AWS 비용 계산"
+  short_description: "AWS 리소스 기반 월 예상비용을 안전하게 산정"
+  default_prompt: "Use $aws-cost-calculation to estimate this month’s AWS cost from accessible resources."
