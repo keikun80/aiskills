@@ -5,6 +5,11 @@ description: Plan, create, and verify AWS EBS snapshots with per-volume Name tag
 
 # 스냅샷 만들기
 
+## Personalization and missing values
+
+Before accessing AWS, establish the target environments and their approved profiles, region, instance or volume selection, purpose, and required tags from the user’s request or confirmed configuration. Ask for missing required items together when possible, and never use placeholders as real values. Do not ask for passwords, access keys, or tokens in the conversation. The scope confirmation and environment-specific approvals below still apply; do not repeat questions for values already established.
+
+
 Safely prepare and execute EBS snapshot creation with AWS CLI. Loading this skill does not authorize AWS queries or changes.
 
 ## Confirm scope first

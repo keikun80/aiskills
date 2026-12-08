@@ -5,6 +5,11 @@ description: Apply agreed tags when preparing or executing AWS resource creation
 
 # AWS resource creation tagging
 
+## Personalization and missing values
+
+Before preparing or creating resources, establish the project, operator, creation date format and time zone, and any additional required tag keys and values. Use only the user’s instructions or confirmed applicable configuration. If any required value is missing, ask for the missing items together before creating the affected resources. Never use a placeholder as an actual tag value. Do not ask again for values already established.
+
+
 When preparing or executing a command or script that creates AWS resources, determine the exact tags from the user's instructions and applicable local tagging policies or established configuration. Preserve tag keys, values, capitalization, punctuation, and user-provided command arguments exactly. Do not invent tag values. If required tags or values cannot be determined, ask the user before creating the affected resources.
 
 For AWS resources created through Codex, include the exact tag keys `project`, `creator`, `operator`, and `date`. Set `creator` to `codex` and determine `operator` from the user or established policy; never use a placeholder as a real tag value. Determine `project` from the user’s instructions or applicable established configuration; do not infer it without evidence. Use the actual creation date, respecting an explicitly specified date format and time zone or an established policy. If any value, its meaning, or the date format or time zone cannot be established, ask the user before creation. Apply any other agreed tags as well.
